@@ -1,0 +1,14 @@
+[project]
+name = "stylehub"
+version = "1.0.0"
+authors = [
+    { name = "Zachary" }
+]
+description = "时尚鞋履商城服务后端"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = []
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
